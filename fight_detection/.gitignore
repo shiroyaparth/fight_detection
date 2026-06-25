@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+
+*.mp4
+*.avi
+*.mov
+
+alert_clips/
+test_videos/
+
+detection_log.txt
+evaluation_results.txt
+
+output_annotated.mp4
