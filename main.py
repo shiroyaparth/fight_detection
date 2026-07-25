@@ -7,7 +7,7 @@ from visualizer import draw_tracks
 
 # --- CONFIG ---
 #VIDEO_PATH = r"C:\Partition\fight_detection\test_videos\V\demo.mp4"  # comment it, if using webcame
-VIDEO_PATH = r"D:\project\fight_detection\fight_detection\test_videos\V\demo.mp4"  # comment it, if using webcame
+VIDEO_PATH = r"D:\project\fight_detection\test_videos\V\demo.mp4"  # comment it, if using webcame
 SAVE_OUTPUT = True
 OUTPUT_PATH = "output_annotated.mp4"
 CLIPS_FOLDER = "alert_clips"
@@ -171,3 +171,5 @@ if alert_log:
     log.info("First alert at         : %.2fs", min(times))
     log.info("Last alert at          : %.2fs", max(times))
 log.info("Full log saved to      : detection_log.txt")
+
+#testing done
